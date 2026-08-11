@@ -10,7 +10,7 @@ This repository started as a study and benchmarking project covering the main ap
 |---|---|---|
 | Binomial Tree (Cox-Ross-Rubinstein) | `CRR.py` | Implemented |
 | Barone-Adesi-Whaley analytic approximation | `BAW.py` | Implemented |
-| Longstaff-Schwartz Monte Carlo (LSM) | `LSM.py` | Coming soon |
+| Longstaff-Schwartz Monte Carlo (LSM) | `LSM.py` | Implemented |
 | Crank-Nicolson with PSOR | `CN_PSOR.py` | Coming soon |
 | Theoretical document (PDF) | `theory.pdf` | Coming soon |
 
@@ -33,6 +33,7 @@ pip install numpy
 .
 ├── BAW.py          # Barone-Adesi-Whaley quadratic approximation
 ├── CRR.py          # Cox-Ross-Rubinstein binomial tree
+├── LSM.py          # Longstaff-Schwartz Monte Carlo method
 └── README.md
 ```
 
@@ -40,7 +41,7 @@ pip install numpy
 
 - [x] CRR binomial tree
 - [x] Barone-Adesi-Whaley
-- [ ] Longstaff-Schwartz Monte Carlo
+- [x] Longstaff-Schwartz Monte Carlo
 - [ ] Implicit finite differences (Crank-Nicolson) with PSOR for the linear complementarity problem
 - [ ] PDF document with the mathematical derivation of each method
 - [ ] Accuracy/runtime comparison across the four methods
